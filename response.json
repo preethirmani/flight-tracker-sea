@@ -1,0 +1,193 @@
+{
+  "pagination": {
+    "limit": 100,
+    "offset": 0,
+    "count": 100,
+    "total": 75
+  },
+  "data": [
+    {
+      "flight_date": "2019-08-24",
+      "flight_status": "scheduled",
+      "departure": {
+        "airport": "string",
+        "timezone": "string",
+        "iata": "string",
+        "icao": "string",
+        "terminal": "string",
+        "gate": "string",
+        "delay": 0,
+        "scheduled": "2019-08-24T14:15:22Z",
+        "estimated": "2019-08-24T14:15:22Z",
+        "actual": "2019-08-24T14:15:22Z",
+        "estimated_runway": "2019-08-24T14:15:22Z",
+        "actual_runway": "2019-08-24T14:15:22Z"
+      },
+      "arrival": {
+        "airport": "string",
+        "timezone": "string",
+        "iata": "string",
+        "icao": "string",
+        "terminal": "string",
+        "gate": "string",
+        "baggage": "string",
+        "delay": 0,
+        "scheduled": "2019-08-24T14:15:22Z",
+        "estimated": "2019-08-24T14:15:22Z",
+        "actual": "2019-08-24T14:15:22Z",
+        "estimated_runway": "2019-08-24T14:15:22Z",
+        "actual_runway": "2019-08-24T14:15:22Z"
+        
+      },
+      "airline": {
+        "name" : "string",
+        "iata": "string",
+        "icao": "string"
+      },
+      "flight": {
+        "number": "string",
+        "iata": "string",
+        "icao": "string",
+        "codeshared": {}
+      },
+      "aircraft": {
+        "registration": "string",
+        "iata": "string",
+        "icao": "string",
+        "icao24": "string"
+      },
+      "live": {
+        "updated": "2019-08-24T14:15:22Z",
+        "latitude": 0,
+        "longitude": 0,
+        "altitude": 0,
+        "direction": 0,
+        "speed_horizontal": 0,
+        "speed_vertical": 0,
+        "is_ground": true
+      }
+    },
+     {
+      "flight_date": "2019-08-24",
+      "flight_status": "scheduled",
+      "departure": {
+        "airport": "string",
+        "timezone": "string",
+        "iata": "string",
+        "icao": "string",
+        "terminal": "string",
+        "gate": "string",
+        "delay": 0,
+        "scheduled": "2019-08-24T14:15:22Z",
+        "estimated": "2019-08-24T14:15:22Z",
+        "actual": "2019-08-24T14:15:22Z",
+        "estimated_runway": "2019-08-24T14:15:22Z",
+        "actual_runway": "2019-08-24T14:15:22Z"
+      },
+      "arrival": {
+        "airport": "string",
+        "timezone": "string",
+        "iata": "string",
+        "icao": "string",
+        "terminal": "string",
+        "gate": "string",
+        "baggage": "string",
+        "delay": 0,
+        "scheduled": "2019-08-24T14:15:22Z",
+        "estimated": "2019-08-24T14:15:22Z",
+        "actual": "2019-08-24T14:15:22Z",
+        "estimated_runway": "2019-08-24T14:15:22Z",
+        "actual_runway": "2019-08-24T14:15:22Z"
+        
+      },
+      "airline": {
+        "name" : "string",
+        "iata": "string",
+        "icao": "string"
+      },
+      "flight": {
+        "number": "string",
+        "iata": "string",
+        "icao": "string",
+        "codeshared": {}
+      },
+      "aircraft": {
+        "registration": "string",
+        "iata": "string",
+        "icao": "string",
+        "icao24": "string"
+      },
+      "live": {
+        "updated": "2019-08-24T14:15:22Z",
+        "latitude": 0,
+        "longitude": 0,
+        "altitude": 0,
+        "direction": 0,
+        "speed_horizontal": 0,
+        "speed_vertical": 0,
+        "is_ground": true
+      }
+    },
+     {
+      "flight_date": "2019-08-24",
+      "flight_status": "scheduled",
+      "departure": {
+        "airport": "string",
+        "timezone": "string",
+        "iata": "string",
+        "icao": "string",
+        "terminal": "string",
+        "gate": "string",
+        "delay": 0,
+        "scheduled": "2019-08-24T14:15:22Z",
+        "estimated": "2019-08-24T14:15:22Z",
+        "actual": "2019-08-24T14:15:22Z",
+        "estimated_runway": "2019-08-24T14:15:22Z",
+        "actual_runway": "2019-08-24T14:15:22Z"
+      },
+      "arrival": {
+        "airport": "string",
+        "timezone": "string",
+        "iata": "string",
+        "icao": "string",
+        "terminal": "string",
+        "gate": "string",
+        "baggage": "string",
+        "delay": 0,
+        "scheduled": "2019-08-24T14:15:22Z",
+        "estimated": "2019-08-24T14:15:22Z",
+        "actual": "2019-08-24T14:15:22Z",
+        "estimated_runway": "2019-08-24T14:15:22Z",
+        "actual_runway": "2019-08-24T14:15:22Z"
+        
+      },
+      "airline": {
+        "name" : "string",
+        "iata": "string",
+        "icao": "string"
+      },
+      "flight": {
+        "number": "string",
+        "iata": "string",
+        "icao": "string",
+        "codeshared": {}
+      },
+      "aircraft": {
+        "registration": "string",
+        "iata": "string",
+        "icao": "string",
+        "icao24": "string"
+      },
+      "live": {
+        "updated": "2019-08-24T14:15:22Z",
+        "latitude": 0,
+        "longitude": 0,
+        "altitude": 0,
+        "direction": 0,
+        "speed_horizontal": 0,
+        "speed_vertical": 0,
+        "is_ground": true
+      }
+    }
+  ]
+}
